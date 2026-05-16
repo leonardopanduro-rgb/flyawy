@@ -1,0 +1,264 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< com.example:flyawy >-------------------------
+[INFO] Building flyawy 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.5.6:run (default-cli) > test-compile @ flyawy >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ flyawy ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ flyawy ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ flyawy ---
+[INFO] skip non existing resourceDirectory C:\Users\leona\Documents\Codex\2026-05-15\files-mentioned-by-the-user-slides\flyawy\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ flyawy ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:3.5.6:run (default-cli) < test-compile @ flyawy <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.5.6:run (default-cli) @ flyawy ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.6)
+
+2026-05-15T21:44:06.810-05:00  INFO 12588 --- [s7solution] [           main] c.e.s7solution.S7solutionApplication     : Starting S7solutionApplication using Java 21.0.8 with PID 12588 (C:\Users\leona\Documents\Codex\2026-05-15\files-mentioned-by-the-user-slides\flyawy\target\classes started by leona in C:\Users\leona\Documents\Codex\2026-05-15\files-mentioned-by-the-user-slides\flyawy)
+2026-05-15T21:44:06.819-05:00  INFO 12588 --- [s7solution] [           main] c.e.s7solution.S7solutionApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-05-15T21:44:08.707-05:00  INFO 12588 --- [s7solution] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-15T21:44:08.819-05:00  INFO 12588 --- [s7solution] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 94 ms. Found 3 JPA repository interfaces.
+2026-05-15T21:44:09.890-05:00  INFO 12588 --- [s7solution] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+2026-05-15T21:44:09.919-05:00  INFO 12588 --- [s7solution] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-15T21:44:09.919-05:00  INFO 12588 --- [s7solution] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-05-15T21:44:10.018-05:00  INFO 12588 --- [s7solution] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-15T21:44:10.023-05:00  INFO 12588 --- [s7solution] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3121 ms
+2026-05-15T21:44:10.281-05:00  INFO 12588 --- [s7solution] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-15T21:44:10.367-05:00  INFO 12588 --- [s7solution] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2026-05-15T21:44:10.429-05:00  INFO 12588 --- [s7solution] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-15T21:44:10.883-05:00  INFO 12588 --- [s7solution] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-15T21:44:10.930-05:00  INFO 12588 --- [s7solution] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-15T21:44:11.215-05:00  INFO 12588 --- [s7solution] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:flyawydb user=SA
+2026-05-15T21:44:11.222-05:00  INFO 12588 --- [s7solution] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-15T21:44:11.311-05:00  INFO 12588 --- [s7solution] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-15T21:44:12.768-05:00  INFO 12588 --- [s7solution] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    drop table if exists booking cascade 
+Hibernate: 
+    drop table if exists flight cascade 
+Hibernate: 
+    drop table if exists user_class cascade 
+Hibernate: 
+    create table booking (
+        booking_date timestamp(6),
+        customer_id bigint not null,
+        flight_id bigint not null,
+        id bigint generated by default as identity,
+        customer_first_name varchar(255),
+        customer_last_name varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table flight (
+        available_seats integer,
+        est_arrival_time timestamp(6),
+        est_departure_time timestamp(6),
+        id bigint generated by default as identity,
+        airline_name varchar(255),
+        flight_number varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table user_class (
+        id bigint generated by default as identity,
+        email varchar(255),
+        first_name varchar(255),
+        last_name varchar(255),
+        password varchar(255),
+        role varchar(255),
+        username varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    alter table if exists booking 
+       add constraint FKkuitkhd9yjd3ikkcjof99o1xe 
+       foreign key (customer_id) 
+       references user_class
+Hibernate: 
+    alter table if exists booking 
+       add constraint FK546eybei9q7dsna94vryofrbr 
+       foreign key (flight_id) 
+       references flight
+2026-05-15T21:44:12.868-05:00  INFO 12588 --- [s7solution] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-15T21:44:13.772-05:00  INFO 12588 --- [s7solution] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-15T21:44:15.045-05:00  WARN 12588 --- [s7solution] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-15T21:44:15.399-05:00  INFO 12588 --- [s7solution] [           main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-05-15T21:44:15.403-05:00  WARN 12588 --- [s7solution] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-05-15T21:44:15.856-05:00  INFO 12588 --- [s7solution] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:flyawydb'
+2026-05-15T21:44:15.995-05:00  INFO 12588 --- [s7solution] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path '/'
+2026-05-15T21:44:16.020-05:00  INFO 12588 --- [s7solution] [           main] c.e.s7solution.S7solutionApplication     : Started S7solutionApplication in 9.947 seconds (process running for 10.805)
+2026-05-15T21:44:35.286-05:00  INFO 12588 --- [s7solution] [nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-15T21:44:35.291-05:00  INFO 12588 --- [s7solution] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-15T21:44:35.294-05:00  INFO 12588 --- [s7solution] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+Hibernate: 
+    select
+        f1_0.id 
+    from
+        flight f1_0 
+    where
+        f1_0.flight_number=? 
+    fetch
+        first ? rows only
+Hibernate: 
+    insert 
+    into
+        flight
+        (airline_name, available_seats, est_arrival_time, est_departure_time, flight_number, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    select
+        u1_0.id 
+    from
+        user_class u1_0 
+    where
+        u1_0.email=? 
+    fetch
+        first ? rows only
+Hibernate: 
+    select
+        u1_0.id 
+    from
+        user_class u1_0 
+    where
+        u1_0.username=? 
+    fetch
+        first ? rows only
+Hibernate: 
+    insert 
+    into
+        user_class
+        (email, first_name, last_name, password, role, username, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        user_class u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        user_class u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        user_class u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        user_class u1_0 
+    where
+        u1_0.username=?
+Hibernate: 
+    select
+        f1_0.id,
+        f1_0.airline_name,
+        f1_0.available_seats,
+        f1_0.est_arrival_time,
+        f1_0.est_departure_time,
+        f1_0.flight_number 
+    from
+        flight f1_0 
+    where
+        lower(f1_0.flight_number) like ? escape ''
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        user_class u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        user_class u1_0 
+    where
+        u1_0.username=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        user_class u1_0 
+    where
+        u1_0.email=?
